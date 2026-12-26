@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+instance/
+instance_backup/
+.pytest_cache/
+.env
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+.env.*
+backup_frontend/

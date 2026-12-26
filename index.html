@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1ecff"><title>Campus Pulse — Your campus day, organized</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Campus Pulse home"><span class="brand-mark"><i></i><b></b></span><span>Campus<span class="brand-pulse">Pulse</span><small>Your campus day, organized.</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="primaryNav" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom"><button class="nav-item" data-page="profile"><span class="nav-icon">⚙</span><span>Profile & settings</span></button><button class="nav-item" data-page="help"><span class="nav-icon">?</span><span>Help & FAQ</span></button>
+        <div class="demo-card"><span class="demo-spark">✦</span><strong>Make today count</strong><p>Your campus life, all in one calm place.</p><button data-page="planner" class="text-link">Plan your day <span>→</span></button></div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button id="menuToggle" class="icon-button mobile-menu" aria-label="Open menu">☰</button><div class="breadcrumb"><span>Campus Pulse</span><b>/</b><strong id="crumb">Overview</strong></div>
+        <label class="global-search"><span>⌕</span><input id="globalSearch" placeholder="Search your campus…" autocomplete="off"><kbd>⌘ K</kbd><div id="searchResults" class="search-results hidden"></div></label>
+        <button id="notificationButton" class="icon-button notification-button" aria-label="Notifications">♧<span id="notificationCount" class="notification-dot hidden"></span></button><button class="profile-chip" data-page="profile"><span id="avatar">IR</span><span class="profile-chip-name" id="headerName">Ira</span><span>⌄</span></button>
+      </header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
